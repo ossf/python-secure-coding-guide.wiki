@@ -1,0 +1,18 @@
+
+- Consistent Branching, code quality same level as before 
+	- Have 1.x as the main to use branch instead of main (dev)
+	- Do patch 1.x with bugfixes on main with appropriate documentation.
+	- Move docs under /docs/ asap
+	- Codestyle Black formatter, mdlint
+	- Update link on original /// repo to point to the new one
+
+
+- repository configuration:
+	- same or better safeties as with previous wg- such as signing
+	- PR needs 2 approvals prior to merge
+	- check against OpenSSF scorecards and lineup required work
+
+- backlog grooming, definition of reasonable amount in terms of housekeeping done:
+	- Open bugs: 0
+	- Open PRs: 2x the active contributors
+	- Open issue:4x the active contributorscoding-guide wiki!

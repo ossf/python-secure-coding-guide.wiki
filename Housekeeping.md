@@ -3,7 +3,7 @@
 	- Have 1.x as the main to use branch instead of main (dev)
 	- Do patch 1.x with bugfixes on main with appropriate documentation.
 	- Move docs under /docs/ asap
-	- Codestyle Black formatter, mdlint
+	- Codestyle Black formatter, mdlint [#30](https://github.com/ossf/python-secure-coding-guide/pull/30)
 	- Update link on original /// repo to point to the new one
 
 

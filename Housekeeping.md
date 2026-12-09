@@ -1,6 +1,6 @@
 
 - Consistent Branching, code quality same level as before 
-	- Have 1.x as the main to use branch instead of main (dev)
+	- First visitors should get stable release 1.x branch instead of unstable main (2.x)
 	- Do patch 1.x with bugfixes on main with appropriate documentation.
 	- Move docs under /docs/ asap
 	- Codestyle Black formatter, mdlint [#30](https://github.com/ossf/python-secure-coding-guide/pull/30)
